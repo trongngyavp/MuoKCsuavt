@@ -1,0 +1,27 @@
+import random
+
+def generate_random_number():
+    return random.randint(1, 100)
+
+random_number = generate_random_number()
+print("Random number: ", random_number)
+
+if random_number % 2 == 0:
+    print("Even number")
+else:
+    print("Odd number")
+
+random_list = [random.randint(1, 100) for _ in range(10)]
+print("Random list: ", random_list)
+
+sum_random_list = sum(random_list)
+print("Sum of random list: ", sum_random_list)
+
+max_random_list = max(random_list)
+print("Max element in random list: ", max_random_list)
+
+min_random_list = min(random_list)
+print("Min element in random list: ", min_random_list)
+
+random_list.sort()
+print("Sorted random list: ", random_list)
